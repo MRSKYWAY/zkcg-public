@@ -18,6 +18,14 @@ The current product surface is optimized for issuer-facing RWA workflows that ne
 
 Learn more below 👇
 
+## Post-quantum cryptography
+
+ZKCG has implemented **ML-DSA-65 signed audit exports** for its off-chain pilot. A reviewer can use a trusted ZKCG public key to verify offline that ZKCG issued an export and that its contents are intact. [Signed audit exports](docs/signed_audit_exports.md)
+
+A separate **native STARK proof pilot** verifies two synthetic transfer decisions offline using RISC Zero 3.1.0. It demonstrates verification of the policy calculation over agreed public inputs. [Native STARK transfer pilot](docs/stark_transfer_pilot.md)
+
+The current on-chain settlement path uses secp256k1 ECDSA.
+
 ## What ZKCG Ships Today
 
 Primary workflows:
